@@ -1,0 +1,11 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*_cache*.json
+exports/
+*.csv
+monitor_state.json
+alerts_history.json
+logs/

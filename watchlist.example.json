@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "oskolok_rare_15",
+      "item_name": "Осколок",
+      "quality": 3,
+      "upgrade_level": 15,
+      "discount_percent": 15.0,
+      "max_price": null,
+      "min_profit": 250000,
+      "history_sample_size": 50,
+      "interval_sec": 0,
+      "enabled": true
+    },
+    {
+      "id": "ak15_base",
+      "item_name": "АК-15",
+      "quality": null,
+      "upgrade_level": null,
+      "discount_percent": 12.0,
+      "max_price": null,
+      "min_profit": 500000,
+      "history_sample_size": 40,
+      "interval_sec": 0,
+      "enabled": false
+    }
+  ]
+}

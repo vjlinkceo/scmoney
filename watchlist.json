@@ -1,0 +1,56 @@
+{
+  "rules": [
+    {
+      "id": "солнце_1fcb29",
+      "item_name": "Солнце",
+      "item_id": "qoq6",
+      "quality": 1,
+      "upgrade_level": 15,
+      "discount_percent": 15.0,
+      "max_price": null,
+      "min_profit": 0,
+      "history_sample_size": 50,
+      "interval_sec": 0.0,
+      "enabled": true
+    },
+    {
+      "id": "солнце_c6a73f",
+      "item_name": "Солнце",
+      "item_id": "qoq6",
+      "quality": 2,
+      "upgrade_level": 15,
+      "discount_percent": 15.0,
+      "max_price": null,
+      "min_profit": 0,
+      "history_sample_size": 50,
+      "interval_sec": 0.0,
+      "enabled": true
+    },
+    {
+      "id": "солнце_7c3600",
+      "item_name": "Солнце",
+      "item_id": "qoq6",
+      "quality": 3,
+      "upgrade_level": 15,
+      "discount_percent": 15.0,
+      "max_price": null,
+      "min_profit": 0,
+      "history_sample_size": 50,
+      "interval_sec": 0.0,
+      "enabled": true
+    },
+    {
+      "id": "солнце_c0c1a5",
+      "item_name": "Солнце",
+      "item_id": "qoq6",
+      "quality": 4,
+      "upgrade_level": 15,
+      "discount_percent": 15.0,
+      "max_price": null,
+      "min_profit": 0,
+      "history_sample_size": 50,
+      "interval_sec": 0.0,
+      "enabled": true
+    }
+  ]
+}
